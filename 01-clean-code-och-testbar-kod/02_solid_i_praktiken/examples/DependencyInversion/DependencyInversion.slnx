@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Steg1_Hardkodat/Steg1_Hardkodat.csproj" />
+  <Project Path="Steg2_EttInterface/Steg2_EttInterface.csproj" />
+  <Project Path="Steg3_Arena/Steg3_Arena.csproj" />
+  <Project Path="Steg3_Arena.Tests/Steg3_Arena.Tests.csproj" />
+</Solution>
