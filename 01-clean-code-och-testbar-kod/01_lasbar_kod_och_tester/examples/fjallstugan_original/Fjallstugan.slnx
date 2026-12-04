@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Fjallstugan.Tests/Fjallstugan.Tests.csproj" />
+  <Project Path="Fjallstugan/Fjallstugan.csproj" />
+</Solution>

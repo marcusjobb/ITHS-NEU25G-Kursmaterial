@@ -1,0 +1,24 @@
+# Bygg
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+
+# Tester och täckning
+TestResults/
+coverage*.json
+coverage*.xml
+*.coverage
+coveragereport/
+
+# Editorer
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# Operativsystem
+.DS_Store
+Thumbs.db

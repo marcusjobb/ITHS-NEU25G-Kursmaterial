@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BookingTests/BookingTests.csproj" />
+  <Project Path="Fjallstugan.csproj" />
+</Solution>
