@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Steg1_Switch/Steg1_Switch.csproj" />
+  <Project Path="Steg2_Regler/Steg2_Regler.csproj" />
+  <Project Path="Steg3_LspBrott/Steg3_LspBrott.csproj" />
+  <Project Path="Steg4_LspFix/Steg4_LspFix.csproj" />
+  <Project Path="OpenClosedLiskov.Tests/OpenClosedLiskov.Tests.csproj" />
+</Solution>
