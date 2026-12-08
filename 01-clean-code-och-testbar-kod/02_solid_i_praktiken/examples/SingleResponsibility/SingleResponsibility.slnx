@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Steg1_EnKlassGorAllt/Steg1_EnKlassGorAllt.csproj" />
+  <Project Path="Steg2_Uppdelat/Steg2_Uppdelat.csproj" />
+  <Project Path="Steg2_Uppdelat.Tests/Steg2_Uppdelat.Tests.csproj" />
+</Solution>
