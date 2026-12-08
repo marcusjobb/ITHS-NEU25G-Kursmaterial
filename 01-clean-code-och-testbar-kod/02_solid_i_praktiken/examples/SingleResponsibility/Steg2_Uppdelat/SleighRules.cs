@@ -7,7 +7,7 @@ public sealed class SleighRules
     {
         if (gift.WeightKg > MaxGiftWeightKg)
         {
-            throw new InvalidOperationException($"{gift.Type} väger för mycket för släden.");
+            throw new InvalidOperationException($"{gift.Child}s present {gift.Type} väger för mycket för släden.");
         }
     }
 }

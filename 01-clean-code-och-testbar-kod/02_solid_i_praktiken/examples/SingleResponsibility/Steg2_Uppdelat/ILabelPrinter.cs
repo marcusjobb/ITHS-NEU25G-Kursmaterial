@@ -10,5 +10,6 @@ public sealed class ConsoleLabelPrinter : ILabelPrinter
     {
         Console.WriteLine($"*** TILL {gift.Child.ToUpper()} ***");
         Console.WriteLine($"Innehåll: {gift.Type}");
+        Console.WriteLine();
     }
 }

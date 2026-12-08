@@ -9,7 +9,7 @@ public class GiftOrderProcessor
         // Släd-chefen: får släden plats?
         if (weightKg > 20)
         {
-            throw new InvalidOperationException("För tungt för släden");
+            throw new InvalidOperationException($"{child}s present är för tung för släden");
         }
 
         // Tomtemor: bokföring
