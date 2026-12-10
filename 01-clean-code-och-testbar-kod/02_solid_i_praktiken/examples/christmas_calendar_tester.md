@@ -147,11 +147,11 @@ Varför just de här fem? De är inte slumpade, de ligger vid **gränserna**:
 
 | Datum | Väntat | Varför det är med |
 |---|---|---|
-| 24 dec 2026 | 0 | Själva julafton |
-| 23 dec 2026 | 1 | Dagen före |
-| 25 dec 2026 | 364 | Dagen efter: nu räknar vi till **nästa** års julafton |
-| 25 dec 2027 | 365 | Nästa julafton ligger i ett skottår (2028), så året har en dag extra |
-| 1 jan 2026 | 357 | Långt ifrån jul, mitt i den vanliga grenen |
+| 24 dec 2026 | 0 | Själva julafton 🎅 |
+| 23 dec 2026 | 1 | Dagen före 🎄🎁 |
+| 25 dec 2026 | 364 | Dagen efter: nu räknar vi till **nästa** års julafton 🥲 |
+| 25 dec 2027 | 365 | Nästa julafton ligger i ett skottår (2028) 😮, så året har en dag extra |
+| 1 jan 2026 | 357 | Långt ifrån jul 😭, mitt i den vanliga grenen |
 
 ## Skottårsfällan: varför två fall efter jul?
 
